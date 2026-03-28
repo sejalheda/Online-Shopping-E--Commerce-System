@@ -1,0 +1,11 @@
+--- PRODUCT LIST ---
+ID: 1 | Name: Laptop | Price: 65000 | Rating: 4.5
+ID: 2 | Name: TV | Price: 55000 | Rating: 4.9
+ID: 3 | Name: Mobile Phone | Price: 15000 | Rating: 4.2
+ID: 4 | Name: HeadPhones | Price: 7000 | Rating: 3.8
+ID: 5 | Name: Air conditioners | Price: 20000 | Rating: 4.3
+ID: 6 | Name: Refrigerator | Price: 60000 | Rating: 4.8
+ID: 7 | Name: Washing Machine | Price: 45000 | Rating: 4.1
+ID: 8 | Name: Microwave | Price: 12000 | Rating: 4.5
+ID: 9 | Name: Sofa | Price: 85000 | Rating: 5.0
+ID: 10 | Name: Dining Table | Price: 120000 | Rating: 4.7
